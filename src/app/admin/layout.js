@@ -1,6 +1,10 @@
 import AuthGuard from "@/components/AuthGuard";
 import Sidebar from "@/components/Sidebar";
 
+export const metadata = {
+  title: "Admin Portal",
+};
+
 export default function AdminLayout({ children }) {
   return (
     <AuthGuard allowedRoles={["super_admin"]}>

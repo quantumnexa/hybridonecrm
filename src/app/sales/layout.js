@@ -1,6 +1,10 @@
 import AuthGuard from "@/components/AuthGuard";
 import Sidebar from "@/components/Sidebar";
 
+export const metadata = {
+  title: "Sales Portal",
+};
+
 export default function SalesLayout({ children }) {
   return (
     <AuthGuard allowedRoles={["sales"]}>
