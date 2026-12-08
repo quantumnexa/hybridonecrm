@@ -28,7 +28,7 @@ export default function AuthGuard({ allowedRoles, children }) {
         if (!mounted) return;
         const session = data.session;
         if (!session) {
-          router.replace("/");
+          router.replace("/login");
           return;
         }
         const role =

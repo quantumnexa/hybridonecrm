@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 const APP_NAME = "Hybrid One Crm";
 
 const PAGE_TITLES = {
-  "/": "Sign In",
+  "/": "Home",
   "/login": "Sign In",
   "/auth/update-password": "Update Password",
   "/admin": "Admin",
