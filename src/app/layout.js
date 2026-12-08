@@ -1,5 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import PageTitle from "@/components/PageTitle";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -12,10 +13,6 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: {
-    default: "HybridOne CRM",
-    template: "%s | HybridOne CRM",
-  },
   description:
     "HybridOne CRM - construction management platform for leads, projects, tasks, quotations, attendance and team collaboration.",
   applicationName: "HybridOne CRM",
@@ -25,6 +22,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}>
+        <PageTitle />
         {children}
       </body>
     </html>

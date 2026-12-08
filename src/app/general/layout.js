@@ -1,10 +1,6 @@
 import AuthGuard from "@/components/AuthGuard";
 import Sidebar from "@/components/Sidebar";
 
-export const metadata = {
-  title: "Team Portal",
-};
-
 export default function GeneralLayout({ children }) {
   return (
     <AuthGuard allowedRoles={["general_user"]}>
